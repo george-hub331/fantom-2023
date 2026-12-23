@@ -29,7 +29,7 @@
     "@web3-react/walletconnect-connector": "^6.2.13",
     "@web3auth/web3auth": "^1.1.0",
     "analytics": "^0.8.1",
-    "axios": "^0.27.2",
+    "axios": "^0.36.0",
     "chart.js": "^3.9.1",
     "copy-to-clipboard": "^3.3.2",
     "cors": "^2.8.5",
